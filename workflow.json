@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "User Trigger",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      },
+      "data": {
+        "label": "User Trigger",
+        "description": "Scheduled daily morning or manual 'Generate Tasks Now' trigger"
+      }
+    },
+    {
+      "id": "task_compiler_agent",
+      "type": "Agent",
+      "label": "Task Compiler Agent",
+      "nodeCategory": "agent",
+      "position": {
+        "x": 400,
+        "y": 200
+      },
+      "data": {
+        "agent_id": "6981ad0d32554bdca2ee3747",
+        "agent_name": "Task Compiler Agent",
+        "description": "Fetches recent Slack mentions where user is tagged, analyzes message content to identify actionable items (explicit requests, questions directed at user, mentions with deadlines), categorizes by priority, and compiles a structured morning task list delivered via Slack DM or email",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "temperature": 0.3,
+        "top_p": 1,
+        "tools": [
+          "slack (SLACK_SEARCH_FOR_MESSAGES_WITH_QUERY)",
+          "gmail (GMAIL_SEND_EMAIL)"
+        ]
+      }
+    },
+    {
+      "id": "task_output",
+      "type": "Output",
+      "label": "Task List Output",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      },
+      "data": {
+        "label": "Task List Output",
+        "description": "Structured task list with priority categorization"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "task_compiler_agent",
+      "id": "edge-user_input-task_compiler_agent"
+    },
+    {
+      "source": "task_compiler_agent",
+      "target": "task_output",
+      "id": "edge-task_compiler_agent-task_output"
+    }
+  ]
+}

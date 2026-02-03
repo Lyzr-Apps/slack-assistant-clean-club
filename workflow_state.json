@@ -1,0 +1,24 @@
+{
+  "workflow_created": true,
+  "agents": [
+    {
+      "agent_id": "6981ad0d32554bdca2ee3747",
+      "agent_name": "Task Compiler Agent",
+      "agent_type": "Single",
+      "node_id": "task_compiler_agent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 1,
+      "tools": [
+        "slack (SLACK_SEARCH_FOR_MESSAGES_WITH_QUERY)",
+        "gmail (GMAIL_SEND_EMAIL)"
+      ],
+      "response_schema_saved": true
+    }
+  ],
+  "total_agents": 1,
+  "created_at": "2026-02-03T00:00:00Z",
+  "last_updated": "2026-02-03T00:00:00Z"
+}

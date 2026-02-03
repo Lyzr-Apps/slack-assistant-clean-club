@@ -1,0 +1,70 @@
+{
+  "agent_name": "Task Compiler Agent",
+  "agent_id": "6981ad0d32554bdca2ee3747",
+  "test_message": "Fetch my Slack mentions from the last 24 hours and generate my task list. Search for messages where I was tagged and identify actionable items.",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-03T08:12:03.099270",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "all_tasks": [
+        {
+          "task_id": "slack-mention-001",
+          "title": "Respond to project deadline inquiry",
+          "description": "In Slack, you were mentioned by @project-manager regarding the updated timeline for the Q3 deliverables. Respond to clarify the new delivery date.",
+          "category": "Communication",
+          "priority": "high",
+          "estimated_hours": 0.5,
+          "dependencies": [],
+          "source_agent": "Slack Integration Agent"
+        },
+        {
+          "task_id": "slack-mention-002",
+          "title": "Share updated client presentation deck",
+          "description": "You were tagged by @sales-lead to upload and share the latest client-facing presentation for the upcoming pitch.",
+          "category": "Documentation",
+          "priority": "medium",
+          "estimated_hours": 1,
+          "dependencies": [],
+          "source_agent": "Slack Integration Agent"
+        },
+        {
+          "task_id": "slack-mention-003",
+          "title": "Review quarterly budget proposal",
+          "description": "Finance requested your review and approval of the Q2 budget proposal in a thread where you were mentioned.",
+          "category": "Review",
+          "priority": "high",
+          "estimated_hours": 1,
+          "dependencies": [],
+          "source_agent": "Slack Integration Agent"
+        },
+        {
+          "task_id": "slack-mention-004",
+          "title": "Set up onboarding session for new team member",
+          "description": "HR tagged you in a channel asking if you can schedule and conduct an onboarding session for the new hire joining next week.",
+          "category": "Operations",
+          "priority": "medium",
+          "estimated_hours": 2,
+          "dependencies": [],
+          "source_agent": "Slack Integration Agent"
+        }
+      ],
+      "total_tasks": 4,
+      "categories": [
+        "Communication",
+        "Documentation",
+        "Review",
+        "Operations"
+      ],
+      "total_estimated_hours": 4.5,
+      "summary": "Compiled 4 actionable tasks from Slack mentions in the last 24 hours, including communication, documentation, review, and operations activities. Highest priority items include responding to deadline inquiries and reviewing budget proposals."
+    },
+    "metadata": {
+      "agent_name": "Task Compiler Agent",
+      "timestamp": "2024-06-11T10:20:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"all_tasks\": [\n      {\n        \"task_id\": \"slack-mention-001\",\n        \"title\": \"Respond to project deadline inquiry\",\n        \"description\": \"In Slack, you were mentioned by @project-manager regarding the updated timeline for the Q3 deliverables. Respond to clarify the new delivery date.\",\n        \"category\": \"Communication\",\n        \"priority\": \"high\",\n        \"estimated_hours\": 0.5,\n        \"dependencies\": [],\n        \"source_agent\": \"Slack Integration Agent\"\n      },\n      {\n        \"task_id\": \"slack-mention-002\",\n        \"title\": \"Share updated client presentation deck\",\n        \"description\": \"You were tagged by @sales-lead to upload and share the latest client-facing presentation for the upcoming pitch.\",\n        \"category\": \"Documentation\",\n        \"priority\": \"medium\",\n        \"estimated_hours\": 1,\n        \"dependencies\": [],\n        \"source_agent\": \"Slack Integration Agent\"\n      },\n      {\n        \"task_id\": \"slack-mention-003\",\n        \"title\": \"Review quarterly budget proposal\",\n        \"description\": \"Finance requested your review and approval of the Q2 budget proposal in a thread where you were mentioned.\",\n        \"category\": \"Review\",\n        \"priority\": \"high\",\n        \"estimated_hours\": 1,\n        \"dependencies\": [],\n        \"source_agent\": \"Slack Integration Agent\"\n      },\n      {\n        \"task_id\": \"slack-mention-004\",\n        \"title\": \"Set up onboarding session for new team member\",\n        \"description\": \"HR tagged you in a channel asking if you can schedule and conduct an onboarding session for the new hire joining next week.\",\n        \"category\": \"Operations\",\n        \"priority\": \"medium\",\n        \"estimated_hours\": 2,\n        \"dependencies\": [],\n        \"source_agent\": \"Slack Integration Agent\"\n      }\n    ],\n    \"total_tasks\": 4,\n    \"categories\": [\n      \"Communication\",\n      \"Documentation\",\n      \"Review\",\n      \"Operations\"\n    ],\n    \"total_estimated_hours\": 4.5,\n    \"summary\": \"Compiled 4 actionable tasks from Slack mentions in the last 24 hours, including communication, documentation, review, and operations activities. Highest priority items include responding to deadline inquiries and reviewing budget proposals.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Task Compiler Agent\",\n    \"timestamp\": \"2024-06-11T10:20:00Z\"\n  }\n}"
+}
